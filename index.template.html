@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Progress Tracker</title>
+<meta name="claude:search" content="A cute pastel weight and body fat tracker with morning and evening weigh-ins, a daily habit checklist, steps with calorie estimates, a core workout checklist, a weekly recap and a data tab with CSV export. Cream polka-dot background with stitched candy-colored buttons, in the style of Japanese casual diet record apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Progress <button class="ghost" data-act="unit" id="unitBtn"></button></h1>
+  <div id="st">Loading your data…</div>
+  <div class="tabs"><div class="seg" id="tabs"><button data-act="tab" data-t="today">Today</button><button data-act="tab" data-t="week">Week</button><button data-act="tab" data-t="data">Data</button></div></div>
+  <div id="view"></div>
+</main>
+
+<script>
+(function(){
+{{JS}}
+})();
+</script>
+</body>
+</html>

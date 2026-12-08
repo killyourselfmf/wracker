@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <pattern id="dots" width="120" height="120" patternUnits="userSpaceOnUse">
+      <circle cx="30" cy="30" r="24" fill="#fbe4ea"/><circle cx="90" cy="90" r="24" fill="#fbe4ea"/>
+      <circle cx="90" cy="30" r="22" fill="#eefad2"/><circle cx="30" cy="90" r="22" fill="#eefad2"/>
+    </pattern>
+    <clipPath id="clip"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="512" height="512" fill="#fdfdf0"/>
+    <rect width="512" height="512" fill="url(#dots)"/>
+  </g>
+  <ellipse cx="256" cy="462" rx="120" ry="14" fill="#4a3a4a" opacity=".12"/>
+  <path id="h" d="M256 445C88 332 56 222 88 160C120 98 222 98 256 168C290 98 392 98 424 160C456 222 424 332 256 445Z" fill="#ee7880" stroke="#c9566a" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M256 445C88 332 56 222 88 160C120 98 222 98 256 168C290 98 392 98 424 160C456 222 424 332 256 445Z" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round" opacity=".85" transform="translate(256 280) scale(.86) translate(-256 -280)"/>
+  <ellipse cx="150" cy="170" rx="30" ry="16" fill="#fff" opacity=".35" transform="rotate(-30 150 170)"/>
+  <circle cx="256" cy="245" r="70" fill="#fffefa" stroke="#c9566a" stroke-width="8"/>
+  <g stroke="#e9a0ad" stroke-width="6" stroke-linecap="round">
+    <line x1="256" y1="187" x2="256" y2="199"/><line x1="206" y1="217" x2="216" y2="224"/><line x1="306" y1="217" x2="296" y2="224"/>
+    <line x1="198" y1="262" x2="210" y2="262"/><line x1="314" y1="262" x2="302" y2="262"/>
+  </g>
+  <line x1="256" y1="248" x2="288" y2="214" stroke="#4a3a4a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="256" cy="248" r="10" fill="#4a3a4a"/>
+  <path d="M256 296C238 285 232 274 238 268C243 263 252 265 256 272C260 265 269 263 274 268C280 274 274 285 256 296Z" fill="#ee7880" transform="translate(0 6) scale(1)"/>
+  <g fill="#66d3ab"><path d="M410 80l7 20 20 7-20 7-7 20-7-20-20-7 20-7z"/><path d="M92 96l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/></g>
+  <path d="M432 380c-8-6-12-12-9-16 3-3 8-2 9 2 2-4 7-5 10-2 3 4-1 10-10 16z" fill="#e58aa6"/>
+</svg>
